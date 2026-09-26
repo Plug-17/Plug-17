@@ -5,7 +5,7 @@ Computer Science Student (CS28) @ Kasetsart University, Sriracha Campus
 </h3>
 
 <h4>
-I am interested in Programming Data and computer
+I am interested in Programming Data and Tester
 </h4>
 
 <hr>
